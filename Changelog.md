@@ -47,5 +47,6 @@
 # Releases
 ## v2.0.0
 - Google Form disambungkan kepada Google Sheet yang baru
-- 
+### ditambah
+- utiliti memaparkan data cicir untuk kegunaan guru tingkatan
 
