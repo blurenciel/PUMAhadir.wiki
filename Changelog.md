@@ -31,8 +31,8 @@
 - pembinaan utiliti untuk guru melihat maklumat pelajar menggunakan carian nama dan kelas
 
 # Release candidates
-<img src="https://drive.google.com/uc?id=12J3WQcpeTVidRivTk8ro9oISJfOiqot0" width="200" alt="1.1-beta"/><br/>
 ## 1.0.0-rc
+<img src="https://drive.google.com/uc?id=12J3WQcpeTVidRivTk8ro9oISJfOiqot0" width="200" alt="1.1-beta"/><br/>
 - Uji lari PUMAhadir dilakukan oleh semua guru
 - tempoh uji lari adalah 15/07/2021 - 30/07/2021
 - sebanyak 43,469 entri diterima dalam tempoh uji lari ini
@@ -46,7 +46,11 @@
 
 # Releases
 ## v2.0.0
+<img src="https://drive.google.com/uc?id=187ZiFKVfC8dNwMa45YPc0WFQVbeEC6Ar" width="200" alt="1.1-beta"/><br/>
 - Google Form disambungkan kepada Google Sheet yang baru
 ### ditambah
 - utiliti memaparkan data cicir untuk kegunaan guru tingkatan
+### diubah
+- beberapa elemen antara muka diubah
+
 
